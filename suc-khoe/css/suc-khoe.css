@@ -90,6 +90,18 @@
 
 .book .skpg.front .sk-photo-inset { align-self: flex-end; }
 
+.sk-path-page .sk-photo {
+  width: min(100%, 34em, max(16em, 60dvh));
+  align-self: center;
+}
+
+@media (min-width: 1150px) {
+  .sk-path-page .sk-rows {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .65em 1.25em;
+  }
+}
+
 .sk-practice {
   display: grid;
   grid-template-columns: minmax(0, .72fr) minmax(0, 1fr);

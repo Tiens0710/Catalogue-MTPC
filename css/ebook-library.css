@@ -142,3 +142,96 @@
 
 :fullscreen .ebook-home { grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
 :fullscreen .ebook-library { display: none; }
+
+/* Hướng dẫn tương tác dùng chung cho cả ba ebook. */
+.ebook-guide-launch {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 1rem;
+  padding: .65rem .55rem;
+  border: 0;
+  border-top: 1px solid var(--library-edge);
+  background: transparent;
+  color: var(--library-ink);
+  font: 600 .82rem/1.4 var(--sans);
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+
+.ebook-guide-launch:hover { color: var(--library-accent); }
+.ebook-guide-launch:focus-visible { outline: 2px solid var(--library-accent); outline-offset: -2px; }
+
+.ebook-guide {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+}
+
+.ebook-guide-card {
+  position: absolute;
+  width: min(15.5rem, calc(100vw - 24px));
+  padding: .78rem .85rem .55rem;
+  border: 1px solid #bfcfc3;
+  border-radius: 7px;
+  background: #fbfaf4;
+  color: #172f28;
+  box-shadow: 0 6px 18px #15241e24;
+  pointer-events: auto;
+}
+
+.ebook-guide-card h2 { margin: 0 2rem .3rem 0; font: 800 .95rem/1.3 var(--sans); }
+.ebook-guide-card p { color: #3d544a; font: 400 .82rem/1.45 var(--sans); }
+.ebook-guide-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: .38rem;
+}
+.ebook-guide-count { color: #466355; font-size: .75rem; font-variant-numeric: tabular-nums; }
+.ebook-guide-card button {
+  min-height: 44px;
+  padding: .4rem .68rem;
+  border: 0;
+  border-radius: 4px;
+  font: 700 .81rem/1.35 var(--sans);
+  cursor: pointer;
+}
+.ebook-guide-card .ebook-guide-skip {
+  position: absolute;
+  inset: 0 0 auto auto;
+  min-width: 44px;
+  padding: 0;
+  background: transparent;
+  color: #466355;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.ebook-guide-skip:hover { color: #172f28; }
+.ebook-guide-next { background: transparent; color: #184a3b; }
+.ebook-guide-next:hover { background: #e4eee5; }
+.ebook-guide-card button:focus-visible { outline: 2px solid #397155; outline-offset: -2px; }
+
+.ebook-guide-ring {
+  position: absolute;
+  border: 1px solid #c58c2e;
+  border-radius: 6px;
+}
+.ebook-guide-hand {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border: 1px solid #bfcfc3;
+  border-radius: 50%;
+  background: #fbfaf4;
+  color: #184a3b;
+  font: 500 1.13rem/1 "Segoe UI Symbol", "Apple Symbols", sans-serif;
+  transform: translate(-50%, -50%) rotate(var(--guide-angle, 0deg));
+}
+
+[data-ebook-guide-active] .hint { visibility: hidden; }

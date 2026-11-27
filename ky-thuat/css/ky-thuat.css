@@ -226,6 +226,15 @@
   text-align: center;
 }
 
+@media (max-width: 899px) {
+  .book .kt-events .page-inner {
+    height: auto;
+    grid-template-rows: auto auto 1fr;
+  }
+  .kt-event-pair { grid-template-rows: none; }
+  .kt-event-pair .kt-photo img { height: auto; }
+}
+
 .kt-paths {
   display: grid;
   grid-template-columns: 1fr 1fr;
