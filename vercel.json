@@ -1,0 +1,8 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/suc-khoe/index.html", "destination": "/suc-khoe/", "permanent": true },
+    { "source": "/ky-thuat/index.html", "destination": "/ky-thuat/", "permanent": true }
+  ]
+}
