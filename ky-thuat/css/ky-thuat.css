@@ -1,13 +1,13 @@
 /* Sổ tay Kỹ thuật — mặt sách, kiểu chữ và màu của từng chuyên mục. */
 .book {
   --kt-font: "Be Vietnam Pro", system-ui, sans-serif;
-  --kt-paper: #f3f1e7;
+  --kt-paper: #e7eee7;
   --kt-ink: #15241e;
   --kt-muted: #465750;
   --kt-green: #172f28;
-  --kt-mint: #dce8de;
+  --kt-mint: #d7e5d8;
   --kt-ochre: #edbf67;
-  --kt-amber-paper: #efdcaf;
+  --kt-amber-paper: #efe0bd;
   --kt-line: #203a2d32;
   --kt-inset: clamp(1.15rem, 2.4cqi, 2.35rem);
   --kt-gap: clamp(.8rem, 1.35cqi, 1.3rem);

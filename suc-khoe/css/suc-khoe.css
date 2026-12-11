@@ -240,9 +240,9 @@
   gap: .2em .45em;
 }
 
-.book .page.sk-layout-pair { background: #edf3e9; }
+.book .page.sk-layout-pair { background: #dfeadf; }
 .book .page.sk-layout-portrait { background: var(--reader-mint); }
-.book .page.sk-layout-workshop { background: #f3ead6; }
+.book .page.sk-layout-workshop { background: #efe1c5; }
 
 .sk-layout-pair .sk-program-title {
   padding: .9em 1.15em;

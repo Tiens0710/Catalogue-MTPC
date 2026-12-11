@@ -1,10 +1,10 @@
 /* Catalogue tuyển sinh chính. Khung sách và hiệu ứng lật nằm trong style.css. */
 :root {
-  --reader-paper: #fbfaf4;
+  --reader-paper: #e7eee7;
   --reader-ink: #163b30;
   --reader-green: #184a3b;
-  --reader-mint: #e3efe6;
-  --reader-sand: #f1e8d4;
+  --reader-mint: #d7e5d8;
+  --reader-sand: #efe0bd;
 }
 
 .stage {
