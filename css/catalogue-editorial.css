@@ -225,7 +225,7 @@
 .mtpc-directory .mtpc-page-ref, .mtpc-caption { color: var(--mtpc-muted); font-size: .8em; }
 .mtpc-page-ref { font-weight: 700; font-variant-numeric: tabular-nums; }
 
-.mtpc-medicine .page-inner { grid-template-rows: auto minmax(12em, 1fr) auto auto; }
+.mtpc-medicine .page-inner { grid-template-rows: auto minmax(8.5em, 1fr) auto auto auto; }
 .mtpc-book .mtpc-medicine .mtpc-notice { padding: .7em .8em; background: var(--mtpc-sand); font-size: .9em; margin-top: .35em; }
 .mtpc-notice a { color: inherit; text-underline-offset: .16em; }
 
@@ -245,7 +245,7 @@
 .mtpc-book .mtpc-page .ticks { display: grid; gap: .34em; }
 .mtpc-book .mtpc-page .ticks li { margin: 0; line-height: 1.42; }
 
-.mtpc-pharmacy .page-inner { grid-template-rows: auto minmax(11em, 1fr) auto auto; }
+.mtpc-pharmacy .page-inner { grid-template-rows: auto minmax(8.5em, 1fr) auto auto auto; }
 .mtpc-book .mtpc-pharmacy .duoc-photo-pair {
   grid-template: minmax(0, 1fr) auto / minmax(0, 1.4fr) minmax(0, 1fr);
   align-items: stretch;
@@ -257,10 +257,12 @@
 .mtpc-book .mtpc-nursing .page-inner {
   display: grid;
   grid-template: "title photo" minmax(min-content, .8fr)
+                 "facts photo" auto
                  "skills photo" minmax(min-content, 1fr)
                  "foot foot" auto / minmax(0, 1fr) minmax(0, 1fr);
 }
 .mtpc-nursing .s-group { grid-area: title; align-self: end; }
+.mtpc-nursing .mtpc-facts { grid-area: facts; }
 .mtpc-nursing .hero-photo { grid-area: photo; background-position: 78% center; }
 .mtpc-nursing .curriculum-box { grid-area: skills; align-self: start; }
 .mtpc-nursing .pg-foot { grid-area: foot; }
@@ -270,12 +272,17 @@
 .mtpc-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75em; padding: .8em; background: var(--mtpc-mint); }
 .mtpc-facts > div + div { padding-inline-start: .8em; border-inline-start: 1px solid var(--mtpc-rule); }
 .mtpc-facts dd { margin: .22em 0 0; color: var(--mtpc-muted); font-size: .83em; }
+.mtpc-major-facts > div { min-width: 0; }
+.mtpc-major-facts .duration-extra { grid-column: 1 / -1; padding-top: .35em; border-top: 1px solid var(--mtpc-rule); border-inline-start: 0; }
+.mtpc-major-facts .duration-extra dt { display: inline; font-size: .72em; letter-spacing: 0; }
+.mtpc-major-facts .duration-extra dd { display: inline; margin-inline-start: .35em; font-size: .76em; line-height: 1.35; }
 
 .mtpc-book .mtpc-courses { margin: 0; flex: 1 0 auto; }
 .mtpc-book .mtpc-courses .photo-row { min-width: 0; border: 0; margin: 0; padding: 0; }
 .mtpc-book .mtpc-courses :is(.ph, .illustration-thumb) { position: relative; width: 100%; height: 100%; min-height: 0; margin: 0; aspect-ratio: auto; border-radius: 0; overflow: hidden; }
 .mtpc-book.single .mtpc-courses .photo-row .ph { width: 100%; }
 .mtpc-book .mtpc-courses .photo-row p { line-height: 1.42; }
+.mtpc-book .mtpc-courses .course-meta { margin-top: .32em; color: var(--mtpc-muted); font-size: .7em; line-height: 1.3; }
 .mtpc-courses img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .mtpc-courses .illustration-thumb figcaption { position: absolute; bottom: .3em; left: .35em; padding: .18em .4em; background: var(--mtpc-green); color: #fff; }
 
@@ -396,7 +403,7 @@
   .mtpc-book .mtpc-practice .feature-item > div { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: .5em; align-items: start; }
   .mtpc-book .mtpc-audience .aud { padding: .55em .6em; }
   .mtpc-nursing .hero-photo { background-position: center; }
-  .mtpc-book .mtpc-nursing .page-inner { grid-template: "title" auto "photo" minmax(13em, 1fr) "skills" auto "foot" auto / minmax(0, 1fr); }
+  .mtpc-book .mtpc-nursing .page-inner { grid-template: "title" auto "photo" minmax(10em, 1fr) "facts" auto "skills" auto "foot" auto / minmax(0, 1fr); }
   .mtpc-book .mtpc-technical .mtpc-courses { grid-template-columns: minmax(0, 1fr); }
   .mtpc-book .mtpc-technical .photo-row { grid-template: minmax(6em, 1fr) / minmax(0, .85fr) minmax(0, 1fr); }
   .mtpc-book .mtpc-health .photo-row { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
@@ -419,7 +426,8 @@
   .mtpc-book .mtpc-page .page-inner { row-gap: .55rem; }
   .mtpc-intro .page-inner { grid-template-rows: auto auto minmax(7.5em, 1fr) auto auto; }
   .mtpc-practice .page-inner, .mtpc-audience .page-inner, .mtpc-partners .page-inner, .mtpc-contact .page-inner { grid-template-rows: auto minmax(7em, 1fr) auto auto auto; }
-  .mtpc-medicine .page-inner, .mtpc-pharmacy .page-inner, .mtpc-future .page-inner { grid-template-rows: auto minmax(7.5em, 1fr) auto auto; }
+  .mtpc-medicine .page-inner, .mtpc-pharmacy .page-inner { grid-template-rows: auto minmax(6.5em, 1fr) auto auto auto; }
+  .mtpc-future .page-inner { grid-template-rows: auto minmax(7.5em, 1fr) auto auto; }
   .mtpc-computing .page-inner { grid-template-rows: auto minmax(6.5em, 1fr) auto auto auto; }
   .mtpc-book .mtpc-directory .major-row { padding-block: .38em; }
 }

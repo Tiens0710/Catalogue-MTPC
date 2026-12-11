@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css?v=2.72" />
   <link rel="stylesheet" href="css/catalogue.css?v=6.3" />
-  <link rel="stylesheet" href="css/ky-thuat.css?v=5" />
+  <link rel="stylesheet" href="css/ky-thuat.css?v=6" />
   <link rel="stylesheet" href="../css/ebook-library.css?v=6" />
 </head>
 <body class="ebook-home">
@@ -26,19 +26,19 @@
       <h2>Thư viện ebook</h2>
       <ul>
         <li>
-          <a href="../">
+          <a href="../index.html">
             <img class="ebook-library-cover" src="../images/cover-2026.jpg" alt="" width="43" height="56" />
             <span>Catalogue chính</span>
           </a>
         </li>
         <li>
-          <a href="../suc-khoe/">
+          <a href="../suc-khoe/index.html">
             <img class="ebook-library-cover" src="../suc-khoe/images/y-si.jpg" alt="" width="43" height="56" />
             <span>Sổ tay Sức khỏe</span>
           </a>
         </li>
         <li>
-          <a href="./" aria-current="page">
+          <a href="index.html" aria-current="page">
             <img class="ebook-library-cover" src="../ky-thuat/images/bia-ky-thuat.webp" alt="" width="43" height="56" />
             <span>Sổ tay Kỹ thuật</span>
           </a>
@@ -64,7 +64,7 @@
               <div>
                 <p class="kt-cover-edition">Sổ tay tuyển sinh 2026</p>
                 <h1 class="cover-main-title">Kỹ thuật</h1>
-                <p class="kt-cover-credit">Ảnh minh họa AI</p>
+
               </div>
               <button class="cover-open" type="button" data-goto="2">Mở sổ tay <span aria-hidden="true">→</span></button>
             </div>
@@ -123,7 +123,7 @@
                 <span class="kt-index-page" aria-label="Trang 7">07</span>
               </a>
             </nav>
-            <p class="kt-caption">Ảnh CNTT, hàn và sửa chữa máy tính là minh họa AI.</p>
+
             <a class="kt-link" href="#so-sanh" data-goto="10">So sánh các hướng học <span aria-hidden="true">→</span></a>
             <a class="kt-link" href="#dien-lanh" data-goto="8">Tìm hiểu nghề Điện lạnh <span aria-hidden="true">→</span></a>
             <footer class="pg-foot"><span>03</span></footer>
@@ -140,7 +140,7 @@
             </header>
             <figure class="kt-photo kt-photo-fill">
               <img src="images/minh-hoa-cntt.webp" alt="Hướng dẫn sử dụng máy tính trong phòng thực hành mô phỏng" />
-              <figcaption>Phòng thực hành máy tính · Minh họa AI</figcaption>
+              <figcaption>Phòng thực hành máy tính</figcaption>
             </figure>
             <dl class="kt-facts" aria-label="Thời gian đào tạo">
               <div><dt>1,5 năm</dt><dd>Sau THPT hoặc tương đương</dd></div>
@@ -165,11 +165,15 @@
           <div class="page-inner">
             <header>
               <h2 class="kt-title">Sơn ô tô</h2>
-              <p class="kt-level">Khóa ngắn hạn · Hỏi lịch mở lớp</p>
+              <p class="kt-level">Khóa ngắn hạn · thông tin theo đợt</p>
             </header>
+            <dl class="kt-facts kt-facts-pending" aria-label="Mã nghề và thời lượng">
+              <div><dt>Mã nghề/khóa</dt><dd>Xác nhận theo chương trình</dd></div>
+              <div><dt>Thời lượng</dt><dd>Theo lớp mở</dd></div>
+            </dl>
             <figure class="kt-photo kt-photo-fill">
               <img src="images/minh-hoa-son-o-to.webp" width="1122" height="1402" alt="Người học dùng máy chà để chuẩn bị bề mặt thân xe" />
-              <figcaption>Chuẩn bị bề mặt sơn · Minh họa AI</figcaption>
+              <figcaption>Chuẩn bị bề mặt sơn</figcaption>
             </figure>
             <section class="kt-learn">
               <h3>Nội dung tham khảo</h3>
@@ -190,13 +194,17 @@
             <div class="kt-weld-hero">
               <figure class="kt-photo kt-photo-fill">
                 <img src="images/minh-hoa-han-cong-nghe-cao.webp" alt="Người học mang trang bị bảo hộ thực hành hàn tại bàn" />
-                <figcaption>Thực hành hàn tại xưởng · Minh họa AI</figcaption>
+                <figcaption>Thực hành hàn tại xưởng</figcaption>
               </figure>
               <header>
                 <h2 class="kt-title">Hàn<br>công nghệ cao</h2>
-                <p class="kt-level">Khóa ngắn hạn · Hỏi lịch mở lớp</p>
+                <p class="kt-level">Khóa ngắn hạn · thông tin theo đợt</p>
               </header>
             </div>
+            <dl class="kt-facts kt-facts-pending" aria-label="Mã nghề và thời lượng">
+              <div><dt>Mã nghề/khóa</dt><dd>Xác nhận theo chương trình</dd></div>
+              <div><dt>Thời lượng</dt><dd>Theo lớp mở</dd></div>
+            </dl>
             <section class="kt-learn">
               <h3>Nội dung tham khảo</h3>
               <ul>
@@ -216,8 +224,12 @@
           <div class="page-inner">
             <header>
               <h2 class="kt-title">Sửa chữa<br>máy tính</h2>
-              <p class="kt-level">Khóa ngắn hạn · Hỏi lịch mở lớp</p>
+              <p class="kt-level">Khóa ngắn hạn · thông tin theo đợt</p>
             </header>
+            <dl class="kt-facts kt-facts-pending" aria-label="Mã nghề và thời lượng">
+              <div><dt>Mã nghề/khóa</dt><dd>Xác nhận theo chương trình</dd></div>
+              <div><dt>Thời lượng</dt><dd>Theo lớp mở</dd></div>
+            </dl>
             <section class="kt-learn">
               <h3>Nội dung tham khảo</h3>
               <ul>
@@ -227,7 +239,7 @@
             </section>
             <figure class="kt-photo kt-photo-fill">
               <img src="images/minh-hoa-sua-may-tinh.webp" alt="Kiểm tra linh kiện bên trong máy tính để bàn" />
-              <figcaption>Kiểm tra linh kiện · Minh họa AI</figcaption>
+              <figcaption>Kiểm tra linh kiện</figcaption>
             </figure>
             <p class="kt-note">Hướng công việc tại cửa hàng máy tính hoặc bộ phận hỗ trợ kỹ thuật.</p>
             <footer class="pg-foot"><span>07</span></footer>
@@ -239,8 +251,12 @@
           <div class="page-inner">
             <header>
               <h2 class="kt-title">Điện lạnh</h2>
-              <p class="kt-level">Lắp đặt, bảo dưỡng và sửa chữa thiết bị làm lạnh</p>
+              <p class="kt-level">Khóa ngắn hạn · thông tin theo đợt</p>
             </header>
+            <dl class="kt-facts kt-facts-pending" aria-label="Mã nghề và thời lượng">
+              <div><dt>Mã nghề/khóa</dt><dd>Xác nhận theo chương trình</dd></div>
+              <div><dt>Thời lượng</dt><dd>Theo lớp mở</dd></div>
+            </dl>
             <section class="kt-learn">
               <h3>Nội dung học tham khảo</h3>
               <ul>
@@ -346,7 +362,7 @@
             <h2 class="kt-title">Tư vấn<br>tuyển sinh</h2>
             <figure class="kt-photo kt-photo-fill">
               <img src="images/minh-hoa-ho-so-tuyen-sinh.webp" alt="Bìa đựng hồ sơ, biểu mẫu và bút" />
-              <figcaption>Hồ sơ tuyển sinh · Minh họa AI</figcaption>
+              <figcaption>Hồ sơ tuyển sinh</figcaption>
             </figure>
             <div class="kt-contact">
               <div>
