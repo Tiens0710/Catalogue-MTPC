@@ -235,3 +235,40 @@
 }
 
 [data-ebook-guide-active] .hint { visibility: hidden; }
+
+/* Preserve the full source photo instead of cropping to a fixed frame. */
+.book img {
+  object-fit: contain !important;
+  object-position: center !important;
+}
+.book .cover-photo img {
+  object-fit: cover !important;
+  object-position: center !important;
+  transform: none !important;
+}
+.book .ph.has-img {
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+.ebook-library-cover {
+  object-fit: contain !important;
+}
+
+/* Desktop reader sizing: give the book more of the available screen. */
+@media (min-width: 900px) {
+  .ebook-home {
+    grid-template-columns: clamp(12.5rem, 15vw, 15.5rem) minmax(0, 1fr);
+  }
+  .ebook-home > .stage {
+    gap: 8px;
+    padding: 10px 8px 6px;
+  }
+  .ebook-home > .stage > .book {
+    width: min(1680px, calc(100% - 8px), calc((100dvh - 84px) * 1.72));
+    aspect-ratio: 1.72;
+  }
+  .ebook-home > .stage > .book .page:not(.cover, .backcover, .closing) {
+    font-size: clamp(14px, 1.55cqi, 17px);
+  }
+}

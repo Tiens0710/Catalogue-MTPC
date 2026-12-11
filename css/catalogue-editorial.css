@@ -442,3 +442,56 @@
   .mtpc-book .mtpc-courses .photo-row { min-height: 5em; }
   .mtpc-book .mtpc-technical .photo-row { grid-template-rows: minmax(5em, 1fr); }
 }
+
+/* Contents page: list each training program and link it to its page. */
+.mtpc-directory {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  align-items: start;
+  gap: .85em;
+}
+.mtpc-directory-group { min-width: 0; }
+.mtpc-directory-group + .mtpc-directory-group { margin-top: .65em; }
+.mtpc-directory-group > .directory-group-title {
+  margin: 0 0 .18em;
+  padding: 0 0 .35em;
+  border-bottom: 1px solid var(--mtpc-rule);
+  color: var(--mtpc-green);
+  font: 800 .88em/1.25 var(--mtpc-type);
+}
+.mtpc-book .mtpc-directory .major-row {
+  grid-template-columns: clamp(2.45rem, 5.5cqi, 3.7rem) minmax(0, 1fr) auto;
+  gap: .55em;
+  min-height: 0;
+  padding: .38em .12em;
+}
+.mtpc-book .mtpc-directory .major-info h4 { font-size: .94em; }
+.mtpc-book .mtpc-directory .major-info p { font-size: .74em; line-height: 1.32; }
+.mtpc-directory-secondary { display: grid; align-content: start; gap: .72em; min-width: 0; }
+.directory-course-list { display: grid; }
+.directory-course-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .45em;
+  min-height: 2.7em;
+  padding: .32em .12em;
+  border-bottom: 1px solid var(--mtpc-rule);
+  color: var(--mtpc-ink);
+  text-decoration: none;
+}
+.directory-course-row:hover { background: var(--mtpc-mint); }
+.directory-course-row strong {
+  display: block;
+  font: 800 .88em/1.25 var(--mtpc-type);
+}
+.directory-course-description {
+  display: block;
+  margin-top: .12em;
+  color: var(--mtpc-muted);
+  font: 400 .72em/1.3 var(--mtpc-type);
+}
+@media (max-width: 899px) {
+  .mtpc-directory { grid-template-columns: minmax(0, 1fr); gap: .65em; }
+  .mtpc-directory-secondary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6em; }
+  .directory-course-description { display: none; }
+}
