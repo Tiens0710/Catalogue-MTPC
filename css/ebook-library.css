@@ -272,3 +272,36 @@
     font-size: clamp(14px, 1.55cqi, 17px);
   }
 }
+
+
+/* Keep all book copy inside its page at narrow and zoomed layouts. */
+.book .page-inner,
+.book .page-inner > * {
+  min-width: 0;
+}
+.book .page-inner :is(h1, h2, h3, h4, p, li, dt, dd, figcaption, a) {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+.book .page-inner :is(.h-serif, .ed-title, .kt-title) {
+  min-width: 0;
+  max-width: 100%;
+  line-height: 1.14;
+  overflow-wrap: break-word;
+  word-break: normal;
+  text-wrap: balance;
+}
+
+/* Fit the shared CNTT program heading on one line across all reader sizes. */
+.mtpc-book .page.mtpc-computing .page-inner .one-line-title {
+  font-size: clamp(1.35rem, 3.55cqi, 3.7rem);
+  line-height: 1.14;
+  white-space: nowrap;
+  text-wrap: nowrap;
+}
+.book .page.kt-page.kt-computing .page-inner .one-line-title {
+  font-size: clamp(1.35rem, 3.55cqi, 3.7rem);
+  line-height: 1.14;
+  white-space: nowrap;
+  text-wrap: nowrap;
+}

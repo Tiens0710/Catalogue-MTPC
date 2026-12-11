@@ -84,7 +84,7 @@
 .mtpc-book .mtpc-closing .h-serif {
   margin: 0;
   color: inherit;
-  font: 800 clamp(2rem, 4.55cqi, 4.3rem)/1.025 var(--mtpc-type);
+  font: 800 clamp(2rem, 4.55cqi, 4.3rem)/1.12 var(--mtpc-type);
   letter-spacing: -.057em;
   text-wrap: balance;
 }
@@ -96,6 +96,9 @@
   font: 600 .8em/1.35 var(--mtpc-type);
   font-variant-numeric: tabular-nums;
 }
+.mtpc-book .mtpc-page .program-footer { display: flex; align-items: center; justify-content: space-between; gap: .6em; }
+.mtpc-book .mtpc-page .program-contact-link { display: inline-flex; align-items: center; padding: .2em .48em; background: var(--mtpc-ochre); color: var(--mtpc-ink); font-size: .75em; font-weight: 800; letter-spacing: 0; text-decoration: none; }
+.mtpc-book .mtpc-page .program-contact-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
 .mtpc-book .mtpc-page .s-group { display: grid; gap: .5em; }
 .mtpc-book .mtpc-page .program-level { margin: 0; font-size: .85em; }

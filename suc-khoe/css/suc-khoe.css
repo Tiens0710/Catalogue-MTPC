@@ -52,10 +52,10 @@
 
 .book .skpg .page-inner {
   min-width: 0;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
-.skpg .h-serif { text-wrap: balance; }
+.skpg .h-serif { text-wrap: balance; line-height: 1.14; word-break: normal; overflow-wrap: break-word; }
 
 .skpg .h-serif em {
   font-style: normal;
@@ -137,6 +137,8 @@
 }
 
 .book .skpg .pg-foot span:last-child { margin-inline-start: auto; }
+.book .skpg .program-contact-link { display: inline-flex; align-items: center; padding: .2em .48em; background: var(--reader-green); color: #fff; font-size: .75em; font-weight: 700; letter-spacing: 0; text-decoration: none; }
+.book .skpg .program-contact-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .book .skpg .sk-footer-note {
   color: var(--soft);
   font-weight: 400;
