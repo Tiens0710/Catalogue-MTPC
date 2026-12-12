@@ -506,3 +506,26 @@
   .mtpc-directory-secondary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6em; }
   .directory-course-description { display: none; }
 }
+
+/* Contact page: balance the photo and details inside one ebook page. */
+.mtpc-book .page.mtpc-page.mtpc-contact .page-inner {
+  grid-template-rows: auto auto auto auto auto;
+  align-content: space-between;
+  row-gap: clamp(.55rem, 1.05cqi, 1rem);
+}
+.mtpc-book .page.mtpc-page.mtpc-contact .contact-title {
+  font-size: clamp(1.65rem, 3.45cqi, 3.15rem);
+  line-height: 1.1;
+  white-space: nowrap;
+  text-wrap: nowrap;
+}
+.mtpc-book .page.mtpc-page.mtpc-contact .mtpc-job-fair {
+  width: min(100%, clamp(22em, 36cqi, 29em));
+  aspect-ratio: 2194 / 1504;
+  justify-self: center;
+  align-self: center;
+}
+.mtpc-book .page.mtpc-page.mtpc-contact .mtpc-contact-details {
+  padding: .55em .7em;
+  background: var(--mtpc-mint);
+}
